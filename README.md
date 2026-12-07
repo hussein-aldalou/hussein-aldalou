@@ -35,7 +35,7 @@ I work on mobile robots, state estimation and underwater systems, and I am apply
 
 | Repository | What it is |
 |---|---|
-| robotics-estimation-demos | Educational Python examples (Kalman filter, EKF localisation, gyro + visual heading fusion with outlier gating, probe-heading error analysis, PID depth control) created with AI-assisted coding, with tests and simulated data. |
+| [robotics-estimation-demos](https://github.com/hussein-aldalou/robotics-estimation-demos) | Educational Python examples (Kalman filter, EKF localisation, gyro + visual heading fusion with outlier gating, probe-heading error analysis, PID depth control) created with AI-assisted coding, with tests and simulated data. |
 
 Internship and collaborative university project files are not publicly available. Any release requires confirmation
 of ownership and permission from the relevant parties.
